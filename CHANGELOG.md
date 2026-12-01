@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.51](https://github.com/nzdjb/static-site-generator/compare/v0.13.50...v0.13.51) (2026-12-01)
+
+
+### Bug Fixes
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#1275](https://github.com/nzdjb/static-site-generator/issues/1275)) ([e5b8b11](https://github.com/nzdjb/static-site-generator/commit/e5b8b11e2a3a81e3ba96030fb4c526ebcbe2f0ac))
+
 ## [0.13.50](https://github.com/nzdjb/static-site-generator/compare/v0.13.49...v0.13.50) (2026-11-27)
 
 
