@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.52](https://github.com/nzdjb/static-site-generator/compare/v0.13.51...v0.13.52) (2026-12-04)
+
+
+### Bug Fixes
+
+* bump marked from 18.3.0 to 18.4.0 ([#1278](https://github.com/nzdjb/static-site-generator/issues/1278)) ([8bacfad](https://github.com/nzdjb/static-site-generator/commit/8bacfad2c96226b40903edf3678103ee1f15ba6e))
+
 ## [0.13.51](https://github.com/nzdjb/static-site-generator/compare/v0.13.50...v0.13.51) (2026-12-01)
 
 
