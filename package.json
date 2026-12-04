@@ -19,7 +19,7 @@
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.4",
     "@types/sanitize-html": "^2.9.0",
-    "@typescript-eslint/eslint-plugin": "^8.2.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "esbuild": "^0.28.0",
     "eslint": "^10.0.0",
     "eslint-config-prettier": "^10.0.1",
@@ -27,7 +27,7 @@
     "eslint-plugin-prettier": "^5.0.0",
     "prettier": "^3.0.0",
     "typescript": "^6.0.2",
-    "typescript-eslint": "^8.2.0"
+    "typescript-eslint": "^8.74.0"
   },
   "bin": "dist/src/index.js",
   "dependencies": {
