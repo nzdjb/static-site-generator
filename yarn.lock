@@ -1353,12 +1353,12 @@ __metadata:
   linkType: hard
 
 "glob@npm:^15.0.0":
-  version: 15.0.0
-  resolution: "glob@npm:15.0.0"
+  version: 15.0.2
+  resolution: "glob@npm:15.0.2"
   dependencies:
-    minimatch: "npm:^11.0.5"
+    minimatch: "npm:^11.0.10"
     path-scurry: "npm:^4.1.0"
-  checksum: 10/e68b925d20ba78dfa43f44335d1aa54990d5ab5eee6536107472e859aa9bbdc92a34b3b9a2c8bf5a79ca412f7ff5fb518b1627b8dfdc08987495f6b2e26d5570
+  checksum: 10/e3ac893052a5814353cdd0df157b55007fba051a3f25f7fc5844739fc95574daa83d48ec9505821f70f012062eb59e274b03d5e61ae048424587bb386703395b
   languageName: node
   linkType: hard
 
@@ -1604,7 +1604,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.1, minimatch@npm:^11.0.5":
+"minimatch@npm:^11.0.1, minimatch@npm:^11.0.10, minimatch@npm:^11.0.5":
   version: 11.0.10
   resolution: "minimatch@npm:11.0.10"
   dependencies:
