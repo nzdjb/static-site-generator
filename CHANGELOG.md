@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.59](https://github.com/nzdjb/static-site-generator/compare/v0.13.58...v0.13.59) (2026-12-21)
+
+
+### Bug Fixes
+
+* bump glob from 15.0.5 to 15.0.8 ([#1304](https://github.com/nzdjb/static-site-generator/issues/1304)) ([ffed42f](https://github.com/nzdjb/static-site-generator/commit/ffed42f10a38ec8c9866baccd12a4183cd7634f1))
+* bump sanitize-html from 2.18.2 to 2.19.0 ([#1303](https://github.com/nzdjb/static-site-generator/issues/1303)) ([f6f8578](https://github.com/nzdjb/static-site-generator/commit/f6f8578e91be60ad24fbb658d5c22b63456307e0))
+
 ## [0.13.58](https://github.com/nzdjb/static-site-generator/compare/v0.13.57...v0.13.58) (2026-12-18)
 
 
