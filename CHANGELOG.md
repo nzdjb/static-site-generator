@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.61](https://github.com/nzdjb/static-site-generator/compare/v0.13.60...v0.13.61) (2026-12-23)
+
+
+### Bug Fixes
+
+* bump domutils from 4.0.2 to 4.1.2 ([#1308](https://github.com/nzdjb/static-site-generator/issues/1308)) ([44b5947](https://github.com/nzdjb/static-site-generator/commit/44b59479b6f607902d86518a5260877e636d0661))
+
 ## [0.13.60](https://github.com/nzdjb/static-site-generator/compare/v0.13.59...v0.13.60) (2026-12-23)
 
 
