@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.65](https://github.com/nzdjb/static-site-generator/compare/v0.13.64...v0.13.65) (2026-12-30)
+
+
+### Bug Fixes
+
+* bump minimatch from 11.0.10 to 11.0.31 ([#1319](https://github.com/nzdjb/static-site-generator/issues/1319)) ([e1ea10d](https://github.com/nzdjb/static-site-generator/commit/e1ea10dca13cc72a63c22701eb166d66c8dc274f))
+
 ## [0.13.64](https://github.com/nzdjb/static-site-generator/compare/v0.13.63...v0.13.64) (2026-12-30)
 
 
