@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.64](https://github.com/nzdjb/static-site-generator/compare/v0.13.63...v0.13.64) (2026-12-30)
+
+
+### Bug Fixes
+
+* bump glob from 15.0.14 to 15.0.16 ([#1317](https://github.com/nzdjb/static-site-generator/issues/1317)) ([3fc17f1](https://github.com/nzdjb/static-site-generator/commit/3fc17f169a58a20bbdf6f3ba89cc4361d189d152))
+
 ## [0.13.63](https://github.com/nzdjb/static-site-generator/compare/v0.13.62...v0.13.63) (2026-12-29)
 
 
