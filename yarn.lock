@@ -1345,12 +1345,12 @@ __metadata:
   linkType: hard
 
 "glob@npm:^15.0.0":
-  version: 15.0.16
-  resolution: "glob@npm:15.0.16"
+  version: 15.0.17
+  resolution: "glob@npm:15.0.17"
   dependencies:
     minimatch: "npm:^11.0.28"
     path-scurry: "npm:^4.1.6"
-  checksum: 10/c600282edf2f641935c925a75e9afa8c70f5ea9d4807b880ed8b0bc2eb307ac0c10e7bca0250ee250211a91e7a5342922470ccd4005eb3f7cec687a609093d7c
+  checksum: 10/8025104aaf32adc587422abec7af32bdddc77dd30fc368eff4cc07850051f50ab892574a1796c3240104e9a2e09863710966ed1f5342c73318d08ee2c6080b0b
   languageName: node
   linkType: hard
 
